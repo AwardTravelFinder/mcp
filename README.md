@@ -171,6 +171,10 @@ The MCP server itself is a hosted service at `mcp.awardtravelfinder.com`; this r
 - [Setup guides for every client](https://awardtravelfinder.com/mcp)
 - [Transfer bonus tracker](https://awardtravelfinder.com/transfer-bonuses)
 
+## Not professional advice
+
+Award Travel Finder gives general information about points, miles, award travel and travel credit cards. It is not financial, credit, lending, tax or legal advice, and it does not decide what is right for your own situation. Card terms, bonuses and fees change; check the issuer's current terms before you apply. Consider your own finances, or speak to a qualified adviser, before you apply for credit.
+
 ## Support
 
 Open an issue here, or email [support@awardtravelfinder.com](mailto:support@awardtravelfinder.com).

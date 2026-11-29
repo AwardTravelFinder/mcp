@@ -38,4 +38,4 @@ The tools named below are on the Award Travel Finder MCP connector. If they are 
 3. Minimum spend and deadline.
 4. One line on eligibility rules the user must check themselves.
 
-Do not promise approval. Do not give financial advice beyond the travel-rewards math.
+Do not promise approval. Do not give financial advice beyond the travel-rewards math. End the answer with: "This is general information about travel rewards, not financial or credit advice. Check the issuer's current terms and consider your own finances before you apply."
