@@ -54,7 +54,7 @@ the user reports that symptom, the fix is to delete the header from their config
 ## 3. Verify before handing back
 
 Call `tools/list`. It answers **without authentication**, so you can confirm the
-connection works before the user signs in. A healthy server returns ~86 tools.
+connection works before the user signs in. A healthy server returns a non-empty tool list.
 
 Then have the user run one real query, for example:
 
