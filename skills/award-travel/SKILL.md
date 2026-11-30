@@ -6,7 +6,7 @@ version: 1.0.0
 
 # Award Travel Finder
 
-Search award flight availability across 28 airlines and 23 loyalty programs using points and miles. Powered by the Award Travel Finder MCP server.
+Search award flight availability across dozens of airlines and 20+ loyalty programs using points and miles. Powered by the Award Travel Finder MCP server.
 
 ## Available MCP Tools
 
@@ -103,7 +103,5 @@ Which programs will status-match a given tier, and how long it lasts.
 ## Authentication
 
 The MCP server uses OAuth 2.1 by default. On first tool call, the client redirects the user to awardtravelfinder.com to sign up (or sign in) and approve access — about 30 seconds, free, no credit card. Tokens auto-refresh.
-
-Free tier: **50 searches/month** per account. Paid tiers (150/month and up) at https://awardtravelfinder.com/pricing?utm_source=claude_plugin for power users.
 
 There is no API key, and you must not send an `Authorization` or `X-API-Key` header. API-key auth was retired on 2026-06-07; a static header overrides the OAuth token and every request then 401s despite a successful sign-in.

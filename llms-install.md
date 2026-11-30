@@ -54,7 +54,7 @@ the user reports that symptom, the fix is to delete the header from their config
 ## 3. Verify before handing back
 
 Call `tools/list`. It answers **without authentication**, so you can confirm the
-connection works before the user signs in. A healthy server returns ~86 tools.
+connection works before the user signs in. A healthy server returns a non-empty tool list.
 
 Then have the user run one real query, for example:
 
@@ -72,7 +72,7 @@ seconds and needs no payment card. After they authorize, the call completes.
 - Award inventory is genuinely sparse. An empty result usually means there are no
   seats on that route and date, not that the search failed. Suggest nearby dates
   or a different airline rather than retrying the identical query.
-- 28 airlines can be searched individually; `search_all_airlines` sweeps 11 of them
+- Dozens of airlines can be searched individually; `search_all_airlines` sweeps 11 of them
   at once. Prefer `search_all_airlines` when the user has not named an airline.
 
 ## Troubleshooting
