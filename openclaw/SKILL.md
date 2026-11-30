@@ -15,8 +15,8 @@ Sign in with an awardtravelfinder.com account. On first tool call the client ope
 ### Claude Code (recommended)
 
 ```
-/plugin marketplace add jackculpan/award-travel-finder-plugin
-/plugin install award-travel-finder
+/plugin marketplace add AwardTravelFinder/mcp
+/plugin install award-travel-finder@award-travel-finder
 ```
 
 ### Claude Desktop / Cursor
