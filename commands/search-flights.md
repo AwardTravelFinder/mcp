@@ -5,7 +5,7 @@ argument-hint: "[airline] [from] [to] [date-or-month]"
 
 # Search Award Flights
 
-The user wants to search for award flight availability across the 28 airlines supported by Award Travel Finder.
+The user wants to search for award flight availability across the airlines supported by Award Travel Finder.
 
 ## Arguments
 

@@ -1,6 +1,6 @@
 # Award Travel Finder — Claude Code Plugin & MCP Server
 
-Search award flight availability, compare loyalty programs, and find the best points redemptions from your AI assistant. This plugin connects to the [Award Travel Finder](https://awardtravelfinder.com) MCP server, which exposes 163 first-party award-travel tools over a single hosted endpoint.
+Search award flight availability, compare loyalty programs, and find the best points redemptions from your AI assistant. This plugin connects to the [Award Travel Finder](https://awardtravelfinder.com) MCP server, which exposes 100+ first-party award-travel tools over a single hosted endpoint.
 
 **Works with Claude Code, Claude Desktop, Cursor, Windsurf, ChatGPT, Grok, Antigravity, and any MCP-compatible client.**
 
@@ -103,13 +103,13 @@ Step-by-step playbooks that run on the Award Travel Finder tools. Claude picks t
 
 ## Coverage
 
-**28 airlines** can be searched one at a time with `search_availability`:
+**Dozens of airlines** can be searched one at a time with `search_availability`:
 
 British Airways, Qatar Airways, Cathay Pacific, Virgin Atlantic, Iberia, Emirates, Qantas, Alaska Airlines, American Airlines, JetBlue, Frontier, Southwest, Delta, Japan Airlines, United, TAP Portugal, Cape Air, Icelandair, Condor, Aer Lingus, El Al, Turkish Airlines, ANA, Lufthansa, Air France, KLM, Etihad, Smiles (GOL).
 
 **11 of those** are in the `search_all_airlines` fan-out, which sweeps them together in one call: British Airways, Cathay Pacific, Virgin Atlantic, Iberia, Qatar Airways, Alaska Airlines, JetBlue, Frontier, Southwest, Qantas, Smiles (GOL). Award inventory is genuinely sparse, so a route with no results usually means no seats rather than a broken search.
 
-**23 loyalty programs** have award-chart data via `get_program_rates`:
+**20+ loyalty programs** have award-chart data via `get_program_rates`:
 
 `british-airways`, `qatar-airways`, `singapore-airlines`, `cathay-pacific`, `emirates`, `etihad`, `flying-blue`, `aeroplan`, `turkish-airlines`, `ana`, `jetblue`, `jet2-emirates`, `virgin-atlantic`, `iberia`, `alaska-airlines`, `american-airlines`, `qantas`, `delta-skymiles`, `united`, `lifemiles`, `marriott-bonvoy`, `hilton-honors`, `hyatt`.
 
@@ -117,7 +117,7 @@ British Airways, Qatar Airways, Cathay Pacific, Virgin Atlantic, Iberia, Emirate
 
 ## Tools
 
-163 first-party tools in total. The most-used ones:
+100+ first-party tools in total. The most-used ones:
 
 | Tool | What it does |
 |------|--------------|
