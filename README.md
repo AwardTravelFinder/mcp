@@ -151,7 +151,7 @@ mcp/
     plugin.json          # Plugin metadata
     marketplace.json     # Marketplace listing
   .mcp.json              # MCP server connection config
-  logo.png               # 512x512 opaque marketplace logo
+  assets/                # marketplace artwork
   llms-install.md        # Agent-readable setup steps
   commands/
     search-flights.md    # /atf:search-flights
