@@ -78,6 +78,18 @@ Or use the slash commands:
 /atf:compare-programs british-airways emirates
 ```
 
+## What the tools can change
+
+Most tools only read data. Some tools change your records, send data out, or change who can see it:
+
+- **Add or edit:** flight and hotel bookings, trips, points balances, loyalty statuses, vouchers, referrals, cards, household members, client portfolios, and alert and monitor settings.
+- **Delete:** trips, flight and hotel bookings, flight and delay alerts, route monitors, standing orders, points balances, vouchers, referrals, lounge visits, documents, notifications and spending data.
+- **Cancel:** route monitors and standing orders.
+- **Send:** feedback to the Award Travel Finder team, and in-flight WiFi reports. Alerts and route monitors can notify you when they trigger.
+- **Change access:** create and revoke shareable branded PDFs, regenerate your calendar feed link, connect or disconnect mail and browser accounts, and join or leave a leaderboard.
+
+Your client may ask you to approve each tool call. Read the request before you approve a change, a delete or a share.
+
 ## Task skills
 
 Step-by-step playbooks that run on the Award Travel Finder tools. Claude picks the right one on its own, or you can ask for it by name. Each one needs the Award Travel Finder MCP connector. The same skills show up as MCP prompts (slash commands) in any client that supports prompts. Full list: [awardtravelfinder.com/mcp/skills](https://awardtravelfinder.com/mcp/skills).
