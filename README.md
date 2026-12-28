@@ -1,4 +1,6 @@
 # Award Travel Finder — Claude Code Plugin & MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-awardtravelfinder-mcp-ad436727/badge.svg)](https://www.tensorblock.co/mcp/servers/github-awardtravelfinder-mcp-ad436727)
+
 
 Search award flight availability, compare loyalty programs, and find the best points redemptions from your AI assistant. This plugin connects to the [Award Travel Finder](https://awardtravelfinder.com) MCP server, which exposes 100+ first-party award-travel tools over a single hosted endpoint.
 
